@@ -1,0 +1,49 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning"],
+      "responses": ["Hello! How can I assist you with your health today?", "Hi there!"]
+    },
+    {
+      "tag": "flu_symptoms",
+      "patterns": ["What are the symptoms of flu?", "flu symptoms?", "signs of flu"],
+      "responses": ["Common flu symptoms include fever, cough, sore throat, and body aches."]
+    },
+    {
+      "tag": "cold_symptoms",
+      "patterns": ["What are the symptoms of cold?", "cold symptoms?", "signs of cold", "symptoms of a cold"],
+      "responses": ["Common cold symptoms are runny nose, sneezing, sore throat, and mild headache."]
+    },
+    {
+      "tag": "covid_symptoms",
+      "patterns": ["What are the symptoms of COVID?", "covid symptoms?", "signs of covid", "symptoms of coronavirus"],
+      "responses": ["COVID-19 symptoms include fever, dry cough, tiredness, loss of taste or smell, and difficulty breathing in severe cases."]
+    },
+    {
+      "tag": "allergy_symptoms",
+      "patterns": ["What are the symptoms of allergies?", "allergy symptoms?", "signs of allergies", "symptoms of an allergy"],
+      "responses": ["Common allergy symptoms are sneezing, runny nose, itchy eyes, and skin rashes."]
+    },
+    {
+      "tag": "headache",
+      "patterns": ["I have a headache", "What to do for headache?", "headache remedy", "my head hurts"],
+      "responses": ["For a mild headache, try resting in a quiet room, drinking water, and taking over-the-counter pain relief if needed. If it is severe or persistent, consult a doctor."]
+    },
+    {
+      "tag": "stomach_pain",
+      "patterns": ["I have stomach pain", "stomach ache", "what to do for stomach pain", "my stomach hurts"],
+      "responses": ["For mild stomach pain, rest and drink clear fluids. Avoid solid food for a few hours. If pain is severe or accompanied by vomiting, consult a doctor."]
+    },
+    {
+      "tag": "first_aid",
+      "patterns": ["What should I do for a cut?", "first aid for cut", "how to treat a cut"],
+      "responses": ["Clean the cut with water, stop the bleeding, and cover it with a sterile bandage."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you", "Exit"],
+      "responses": ["Goodbye! Stay healthy.", "Take care!"]
+    }
+  ]
+}
